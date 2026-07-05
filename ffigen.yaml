@@ -1,0 +1,19 @@
+# Run with `dart run ffigen --config ffigen.yaml`.
+name: FlViewBridgeLinuxPlugin
+description: |
+  Bindings for `src/fl_view_bridge_linux_plugin.h`.
+
+  Regenerate bindings with `dart run ffigen --config ffigen.yaml`.
+output: "lib/fl_view_bridge_linux_bindings_generated.dart"
+headers:
+  entry-points:
+    - "linux/include/fl_view_bridge_linux/fl_view_bridge_linux_plugin.h"
+
+  include-directives:
+    - "linux/include/fl_view_bridge_linux/fl_view_bridge_linux_plugin.h"
+
+ffi-native:
+comments:
+  style: any
+  length: full
+ignore-source-errors: true
